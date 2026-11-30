@@ -22,6 +22,13 @@ and run from its project directory:
 node .\dist\src\cli.js demo
 ```
 
+A Git checkout has no `dist` directory. Build it once first:
+
+```powershell
+npm ci --ignore-scripts
+npm run build
+```
+
 The demo uses a disposable temporary archive, no API calls and no personal configuration.
 It checks first-use preservation, a low-pressure no-op, a pressure-triggered batch, stable
 projection bytes, middle-of-log search, complete paged recovery and pin restoration.
@@ -223,4 +230,32 @@ billing, cache-hit or task-quality improvement. Read [the full validation bounda
 The archive is local **plaintext** and can contain source code and credentials. Preserve its
 privacy. Nothing is automatically deleted by default. GC requires configured limits and explicit
 confirmation, applies to the entire selected storage, and cannot guarantee a hard disk quota.
-[Security](SECURITY.md) | [Architecture](docs/ARCHITECTURE.md) | [License](LICENSE)
+
+## Where the documentation is
+
+Current:
+
+| Document | Contents |
+| --- | --- |
+| [README.zh-CN.md](README.zh-CN.md) | Shorter Chinese guide |
+| [docs/INTEGRATIONS.md](docs/INTEGRATIONS.md) | Setup commands and exact boundaries for each host |
+| [docs/OPERATIONS.md](docs/OPERATIONS.md) | Storage, configuration, diagnosis and recovery, retention, backup/upgrade/rollback |
+| [docs/DASHBOARD.md](docs/DASHBOARD.md) | Operating the local dashboard |
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Architecture |
+| [docs/UPSTREAM_CONTRACTS.md](docs/UPSTREAM_CONTRACTS.md) | Upstream host contracts and RTK provenance |
+| [docs/RELEASE_VALIDATION.md](docs/RELEASE_VALIDATION.md) | Validation record; raw outputs are in `docs/validation/` |
+| [SECURITY.md](SECURITY.md) | Security and privacy boundaries |
+| [CHANGELOG.md](CHANGELOG.md) | Changes per version |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Contributing |
+| [LICENSE](LICENSE) | MIT |
+
+Historical snapshots (their counts and "planned" wording describe the date they were written):
+
+| Document | Contents |
+| --- | --- |
+| [docs/PROJECT_REVIEW.zh-CN.md](docs/PROJECT_REVIEW.zh-CN.md) | 2026-10-10 review, with earlier rounds (Chinese) |
+| [docs/DASHBOARD_PLAN.zh-CN.md](docs/DASHBOARD_PLAN.zh-CN.md) | 2026-10-09 dashboard plan (Chinese); DASHBOARD.md describes what was built |
+| [docs/IMPLEMENTATION_REPORT.zh-CN.md](docs/IMPLEMENTATION_REPORT.zh-CN.md) | 2026-10-05 repair report (Chinese) |
+| [docs/IMPROVEMENT_PLAN.zh-CN.md](docs/IMPROVEMENT_PLAN.zh-CN.md) | 2026-10-02/03 assessment and plan (Chinese) |
+| [docs/AUDIT.md](docs/AUDIT.md) | 2026-10-02 engineering audit of 0.3.0-rc.1 |
+| [docs/legacy/](docs/legacy/) | v0.1 and v0.2.0-rc.1 documents |
